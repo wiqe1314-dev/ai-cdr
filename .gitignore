@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.cdr
+*.cdt
+*.bak
+*.tmp
+.venv/
+venv/
+*.log

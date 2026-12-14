@@ -1,0 +1,4 @@
+interface:
+  display_name: "CDR 大模型拆图直写"
+  short_description: "模型独立拆图编程，后台先写文字和矢量，高清素材返回后原位嵌入"
+  default_prompt: "用 $cdr-model-write 把这张图转成可编辑 CDR，低清配图重绘期间先写文字和矢量，素材到齐只保存一次。"
