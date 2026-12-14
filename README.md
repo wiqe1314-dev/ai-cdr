@@ -68,4 +68,4 @@ $py = (Get-Content -Raw -Encoding utf8 $cfg | ConvertFrom-Json).python
 
 ## License
 
-未声明。
+[MIT](LICENSE) © 2026 wiqe1314-dev
